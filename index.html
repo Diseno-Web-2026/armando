@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<!--
+  EJEMPLO DE SOLUCIÓN · Tarea 1
+
+  Así puede quedar el HTML de tu sitio. Es una guía, no algo para copiar:
+  tu sitio lleva tu nombre, tus proyectos y tus textos (o el tema que hayas elegido).
+
+  Lo que pide la tarea y dónde está aquí:
+  1. <header> con el nombre del sitio y un <nav> con enlaces ........ PASO 2
+  2. Una sección con al menos 3 elementos (imagen con alt, título
+     y descripción) ................................................. PASO 3
+  3. Contacto con formulario (nombre, correo, mensaje y botón) ....... PASO 4
+  4. <footer> con el año y un enlace a tu GitHub ..................... PASO 5
+
+  Todavía no lleva CSS (diseño): por eso se ve en blanco y negro. Eso es normal;
+  los estilos los ponemos en el sábado 3.
+-->
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- PASO 1: el título de la pestaña del navegador -->
+  <title>Jesús Armando Enríquez - Trabajo</title>
+</head>
+
+<body>
+
+  <!-- Ya no está la frase "¡Si puedes leer esto, tu página funciona!" -->
+
+  <!-- PASO 2: ENCABEZADO
+       id="inicio" es a donde lleva el enlace "Inicio" del menú -->
+  <header id="inicio">
+    <h1>Alex Rivera</h1>
+    <p>Estudiante de desarrollo de aplicaciones y videojuegos. Programo en Java y C# con Unity.</p>
+
+    <!-- MENÚ: cada href="#algo" lleva a la parte de la página que tenga id="algo".
+         Es como un "ir a" dentro de la misma página.
+         Si el href y el id no son iguales (mayúsculas, acentos, guiones), el enlace no hace nada. -->
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- PASO 3: SECCIÓN CON 3 ELEMENTOS
+         Aquí son proyectos, pero pueden ser juegos, productos, personajes...
+         Cada elemento va en su propio <article> (una pieza que se entiende sola).
+         Truco: haz el primero, cópialo dos veces y cambia los textos. -->
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+
+      <article>
+        <!-- src = dónde está el archivo · alt = qué se ve en la imagen.
+             Si sale un ícono roto, el nombre en src no coincide con el del archivo. -->
+        <img src="imagenes/proyecto-1.svg" alt="Juego en 2D: un cuadro amarillo salta sobre una plataforma azul junto a un triángulo rojo">
+        <h3>Cuadro saltarín</h3>
+        <p>Juego de plataformas donde un cuadro esquiva triángulos. Mi primer proyecto en Unity.</p>
+        <p>Tecnologías: Unity y C#</p>
+        <!-- Los juegos de Unity NO se suben aquí: se publican en itch.io y se enlazan.
+             target="_blank" abre el enlace en otra pestaña. -->
+        <a href="https://itch.io" target="_blank">Jugar en itch.io</a>
+      </article>
+
+      <article>
+        <img src="imagenes/proyecto-2.svg" alt="Ventana de una calculadora con pantalla verde y botones azules">
+        <h3>Calculadora</h3>
+        <p>Calculadora de escritorio con las cuatro operaciones básicas, hecha para la clase de programación.</p>
+        <p>Tecnologías: Java</p>
+        <a href="https://github.com" target="_blank">Ver el código en GitHub</a>
+      </article>
+
+      <article>
+        <img src="imagenes/proyecto-3.svg" alt="Lista de tareas con dos pendientes marcados como hechos y uno sin marcar">
+        <h3>Lista de pendientes</h3>
+        <p>Programa para anotar tareas y marcarlas como hechas.</p>
+        <p>Tecnologías: Java</p>
+        <!-- Si un proyecto no tiene repo ni itch.io, no pasa nada: se queda sin enlace -->
+      </article>
+    </section>
+
+    <!-- PASO 4: CONTACTO
+         Por ahora el formulario no envía nada: solo es la estructura. -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form>
+        <!-- El for del <label> y el id del <input> deben ser iguales:
+             así, al dar clic en el texto, se activa la casilla -->
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre">
+
+        <!-- type="email" revisa que lo escrito tenga forma de correo -->
+        <label for="correo">Correo</label>
+        <input type="email" id="correo" name="correo">
+
+        <!-- <textarea> es una caja de varias líneas; rows = cuántas líneas se ven -->
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- PASO 5: PIE DE PÁGINA con el año y el enlace a tu GitHub.
+       Cambia "tu-usuario" por tu usuario de GitHub. -->
+  <footer>
+    <p>© 2026 Alex Rivera</p>
+    <a href="https://github.com/tu-usuario" target="_blank">Mi GitHub</a>
+  </footer>
+
+</body>
+</html>
